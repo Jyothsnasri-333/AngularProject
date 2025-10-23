@@ -1,0 +1,8 @@
+<form [formGroup]="formgroup" (ngSubmit)="onSubmit()">
+    <input type="text" placeholder="Enter Product Id" formControlName="productId"><br>
+    <input type="text" placeholder="Enter Product Name" formControlName="productName"><br>
+    <input type="text" placeholder="Enter Product Address" formControlName="productAddress"><br>
+    <input type="text" placeholder="Enter Product Rating" formControlName="productRating"><br>
+    <input type="text" placeholder="Enter Product Price" formControlName="productPrice"><br>
+    <button type="submit" [disabled]="formgroup.invalid">Register</button>
+</form>
